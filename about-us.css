@@ -1,0 +1,116 @@
+.item{
+    transition: .5s ease-in-out;
+}
+
+.item img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    max-width: 400px;
+    max-height: 400px; 
+    display: block;
+}
+
+.item:hover{
+    transform: scale(1.1);
+}
+
+@media (max-width: 576px) {
+    .item {
+        width: 50%; 
+    }
+}
+
+@media (min-width: 577px) and (max-width: 768px) {
+    .item {
+        width: 33.33%;
+    }
+}
+
+/*About us Settings*/
+.about-us-img-settings{
+    width: 100%;
+    height: auto;
+    max-width: 500px;
+    max-height: 500px;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.5), 0 6px 20px 0 rgba(0, 0, 0, 0.5);
+}
+
+.about-us-content h1{
+    font-family: "Oswald", sans-serif;
+    font-size: 35px;
+}
+
+.about-us-content p{
+    text-align: justify;
+    padding: 30px;
+    font-family: "Ruwudu", sans-serif;
+    font-size: 25px;
+}
+
+.about-us-text-box{
+    padding: 50px;
+}
+
+/*Gallery Section*/
+.gallary-section h1{
+    font-family: "Oswald", sans-serif;
+    font-size: 40px;
+    text-align: center;
+}
+
+.gallary-section p{
+    padding: 30px;
+    font-family: "Ruwudu", sans-serif;
+    font-size: 25px;
+    text-align: center;
+}
+
+/*Testimonials Area*/
+.testimonial-heading{
+    font-family: "Oswald", sans-serif;
+}
+
+.testimonial{
+    background-color: #28242c;
+    padding: 15px;
+}
+
+.testimonials-area h1{
+    font-family: "Oswald", sans-serif;
+    color: #fff;
+}
+
+.testimonials-area p{
+    font-family: "Ruwudu", sans-serif;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: justify;
+    color: #fff;
+}
+
+.profile-pics{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: 5px solid;
+    width: 100%;
+    height: auto;
+    max-width: 150px;
+    max-height: 150px;
+    border-radius: 200px;
+}
+
+/*Contact-Details*/
+.contact-heading{
+    font-family: "Oswald", sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.map-area{
+    padding: 30px;
+}
+
+.contact-area{
+    padding: 30px;
+}

@@ -1,0 +1,203 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+::-webkit-scrollbar { display: none }
+
+@font-face {
+    font-family: LogoFont;
+    src: url('a_asian_ninja/aAsianNinja.ttf');
+}
+
+/*Navbar Styles*/
+.navbar .navbar-brand{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    color: #ffffff;
+}
+
+[class*="design"]{
+    color: #3498db;
+}
+
+#collapsibleNavbar li{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+}
+
+#collapsibleNavbar a{
+    color: #ffffff;
+}
+
+.dropdown-menu{
+    background-color: #333;
+}
+
+.dropdown-menu a {
+    color: #333; 
+    transition: background-color 0.3s ease; 
+}
+
+.dropdown-menu a:hover {
+    background-color: #3498db; 
+    color: #333; 
+}
+
+.nav-button {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    border: 2px solid #3498db; 
+    border-radius: 5px; 
+    background-color: #3498db; 
+    color: #ffffff; 
+    transition: background-color 0.3s, color 0.3s; 
+
+    &:hover {
+        background-color: #ffffff; 
+        color: #3498db; 
+    }
+}
+
+/*Featured Items Container*/
+.featured-container{
+    margin: 30px;
+}
+
+.Featured-header{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 60px;
+}
+
+.featured-container .row{
+    display: grid;
+    grid-template-columns: 5;
+    grid-template-rows: auto;
+    grid-gap: 10px;
+}
+
+.featured-product-settings p{
+    text-align: justify;
+}
+
+.featured-product-settings img{
+    width: 100%;
+    max-width: 1200px;
+    height: 100%;
+    max-height: 700px;
+    border-radius: 25px;
+    padding: 20px;
+}
+
+[class*="discount"] {
+    text-decoration: line-through;
+    color: #3498db;
+}
+
+.card-title{
+    font-family: "Oswald", sans-serif;
+    font-size: 25px;
+}
+
+.card-text{
+    font-family: "Ruwudu", sans-serif;
+    font-size: 20px;
+}
+
+.item-button {
+    padding: 5px 10px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    border: 2px solid #3498db; 
+    border-radius: 5px; 
+    background-color: #3498db; 
+    color: #ffffff; 
+    transition: background-color 0.3s, color 0.3s; 
+
+    &:hover {
+        background-color: #ffffff; 
+        color: #3498db; 
+    }
+}
+
+
+/*cta portion*/
+.cta-portion{
+    background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)), url('Images Used/cta-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 50px;
+}
+
+.cta-portion h1{
+    color: #fff;
+    font-family: "Oswald", serif;
+    font-weight: 500;
+    font-style: normal;
+    text-align: center;
+}
+
+.button-style {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    border: 2px solid #3498db; 
+    border-radius: 5px; 
+    background-color: #3498db; 
+    color: #ffffff; 
+    transition: background-color 0.3s, color 0.3s; 
+
+    &:hover {
+        background-color: #ffffff; 
+        color: #3498db; 
+    }
+}
+
+/*Footer Links*/
+footer {
+    background-color: #28242c;
+    color: white;
+    padding: 20px;
+}
+
+footer h1{
+    font-family: "Oswald", sans-serif;
+}
+
+footer p{
+    font-family: "Ruwudu", sans-serif;
+}
+
+.footer-links{
+    list-style: none;
+}
+
+.footer-links li{
+    margin: 5px 10px;
+}
+
+.list-unstyled a {
+    text-decoration: none;
+    font-family: "Ruwudu", sans-serif;
+    color: white;
+    font-size: 16px;
+}
+
+.copyright {
+    grid-column: span 2;
+    text-align: center;
+    margin-top: 20px;
+}

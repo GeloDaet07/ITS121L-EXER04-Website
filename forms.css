@@ -1,0 +1,74 @@
+.form-design {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px; 
+    width: 100%;
+    margin: auto;
+    margin-top: 20px; 
+    margin-bottom: 20px; 
+}
+
+.form-header{
+    font-family: "Oswald", sans-serif;
+    color: white;
+}
+
+.form-title{
+    font-family: "Oswald", sans-serif;
+    font-weight: 500;
+    color: #000;
+}
+
+.preferred-content-label{
+    font-family: "Ruwudu", sans-serif;
+    color: #000;
+}
+
+.form-design .email,
+.form-design .gender,
+.form-design .preferred-content,
+.form-design .Suggestions_Part {
+    margin-bottom: 15px;
+}
+
+.form-design .form-control {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+
+.form-design #suggestions-area {
+    resize: vertical;
+}
+
+.form-design .form-button {
+    background-color: #4CAF50;
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: color 1s ease;
+}
+
+.form-design .form-button:hover{
+    background-color: #fff;
+    color: #4CAF50;
+    border: 1px solid #4CAF50;
+}
+
+.form-design .form-button[type="reset"] {
+    background-color: #f44336;
+    font-family: "Oswald", sans-serif;;
+}
+
+.form-design .form-button[type="reset"]:hover {
+    background-color: #fff;
+    color: #f44336;
+    border: 1px solid #f44336;
+}

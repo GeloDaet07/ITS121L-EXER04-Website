@@ -1,0 +1,59 @@
+/*Product Area*/
+.product-showcase{
+    background-color: #3498db;
+}
+
+/*Product Image Settings*/
+.product-image-section{
+    padding: 100px;
+}
+
+.product-img{
+    border: 5px solid black;
+}
+
+.product-details-section{
+    padding: 100px;
+    background-color: #333;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .product-image-section{
+        padding: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .product-details-section{
+        padding: 30px;
+    }
+}
+
+.discount-image{
+    float: left;
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    max-height: 150px;
+    border: none;
+    margin-top: -20px;
+}
+
+@media (max-width: 768px) {
+    .discount-image{
+        max-width: 150px;
+        max-height: 150px;
+    }
+}
+
+.product-details-section h4, h1, th, td, strong{
+    font-family: "Oswald", sans-serif;
+}
+.product-details-section a{
+    text-decoration: none;
+}
+
+.product-details-section p, li{
+    font-family: "Ruwudu", sans-serif;
+}
